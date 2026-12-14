@@ -120,7 +120,7 @@ jobs:
 
     - name: Push to GPR
       if: steps.packages.outputs.exists == 'true'
-      run: dotnet nuget push "$FINAL/*.nupkg" --skip-duplicate --api-key ${{ secrets.REPO_ACCESS_TOKEN }} --source https://nuget.pkg.github.com/BUTR/index.json
+      run: dotnet nuget push "$FINAL/*.nupkg" --skip-duplicate --api-key ${{ secrets.GITHUB_TOKEN }} --source https://nuget.pkg.github.com/BUTR/index.json
 
     # Only after the push, so nothing is recorded as published that never reached the feed.
     - name: Record what was published
@@ -203,4 +203,4 @@ jobs:
 
     - name: Push the GUI bundle to GPR
       if: steps.bundle.outputs.packed == 'true'
-      run: dotnet nuget push "$FINAL_BUNDLE/*.nupkg" --api-key ${{ secrets.REPO_ACCESS_TOKEN }} --source https://nuget.pkg.github.com/BUTR/index.json
+      run: dotnet nuget push "$FINAL_BUNDLE/*.nupkg" --api-key ${{ secrets.GITHUB_TOKEN }} --source https://nuget.pkg.github.com/BUTR/index.json
