@@ -1,7 +1,7 @@
 {
   "productId": 1564781494,
   "current": {
-    "public": "60210141644970478"
+    "public": "60326275167623228"
   },
   "builds": [
     {
@@ -2564,6 +2564,31 @@
           "productId": "1564781494",
           "manifest": "826d7fa6eabfbf37db6d1357a846835d",
           "size": 63051440305
+        },
+        {
+          "productId": "1664230388",
+          "manifest": "4da4a4f7662d56a07e9459597439fea3",
+          "size": 1210058736
+        }
+      ]
+    },
+    {
+      "buildId": "60326275167623228",
+      "date": "2026-12-22T06:33:24Z",
+      "label": "1.5.8.128017",
+      "version": "1.5.8",
+      "changeSet": 128017,
+      "metaId": "91192afde9c6e4a577b71406820e4cab",
+      "depots": [
+        {
+          "productId": "1500569639",
+          "manifest": "a764aba41a86e19f4c41ffe492475039",
+          "size": 31386277959
+        },
+        {
+          "productId": "1564781494",
+          "manifest": "12b20e706253b112c36b158b9d3b17aa",
+          "size": 63057573178
         },
         {
           "productId": "1664230388",
