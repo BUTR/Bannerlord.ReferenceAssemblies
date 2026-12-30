@@ -1230,9 +1230,10 @@
       ],
       "version": "v1.5.8",
       "changeSet": 127813,
+      "publishedVersion": "1.5.8.127813",
       "moduleVersions": {
-        "Native": "v1.5.8",
-        "Multiplayer": "v1.5.8"
+        "Multiplayer": "v1.5.8",
+        "Native": "v1.5.8"
       },
       "manifests": {
         "1863441": "4600158355233690511"
