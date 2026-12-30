@@ -2561,6 +2561,7 @@
       ],
       "version": "v1.5.8",
       "changeSet": 128017,
+      "publishedVersion": "1.5.8.128017",
       "moduleVersions": {},
       "manifests": {
         "1393601": "4813705981880282556"
