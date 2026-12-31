@@ -8662,6 +8662,8 @@
       ],
       "version": "v1.5.8",
       "changeSet": 128017,
+      "publishedVersion": "1.5.8.128017",
+      "publishedGuiV3Version": "1.5.8.128017",
       "moduleVersions": {
         "BirthAndDeath": "v1.5.8",
         "NavalDLC": "v1.3.8",
